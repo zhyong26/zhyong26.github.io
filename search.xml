@@ -1,6 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>我写了 69 篇博客后，终于想明白了一件事</title>
+    <url>/posts/e137.html</url>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><p>2026 年初，我在甘肃老家过年，闲着没事，用新买的 Mac M1 重新搭了个博客。</p>
+<p>这是我第四次折腾博客了。前几次都差不多 — 建站、换主题、写几篇技术文章，然后慢慢停更，最后连域名都懒得续费。</p>
+<p>但这次不一样。到 2026 年底，我居然写了 69 篇文章。虽然大部分是 AI 帮我生成的，但至少有东西在往前走。</p>
+<p>然后，我卡住了。</p>
+<p>不是技术上的卡 — APQP 流程、材料工艺，这些我工作中的东西，该写的都写完了。而是我发现，自己除了写技术，不会写别的。看到别人博客里那些有观点、有思考的文章，我想写，但写不出来。</p>
+<span id="more"></span>
+
+<p>这才意识到，我的语文水平一直有问题。高中时语文成绩垫底，写作文、理解文章都是弱项，但我一直没当回事。直到自己想表达点什么的时候，才发现连把想法说清楚都费劲。</p>
+<h2 id="我的博客四阶段"><a href="#我的博客四阶段" class="headerlink" title="我的博客四阶段"></a>我的博客四阶段</h2><p>回头看我写博客的经历，大概可以分成四个阶段。</p>
+<p><strong>第一阶段：2019-2021，技术博客的蜜月期</strong></p>
+<p>那时候国内互联网搜索体验不好，我经常折腾各种软件，就把下载链接和使用方法汇总发在博客上。访问量不错，也确实帮到了一些人。</p>
+<p>除了写博客，折腾博客本身也是一种享受 — 建站、换框架、改主题，乐此不疲。</p>
+<p>但写着写着，问题来了。互联网内容同质化严重，我写的东西网上早有了。时间一长，就觉得写博客失去了意义，有时候没东西可写，或者说是<strong>为了写博客而写博客</strong>。</p>
+<p>再加上访问量上来后，OSS 存储费用增加。刚毕业两三年，预算不足，域名也没续费，博客彻底停更。</p>
+<p><strong>第二阶段：反复折腾，没坚持下来</strong></p>
+<p>第一阶段之后，我又折腾了好几次。换域名、换博客框架，每次写了一部分文章，最后都没坚持下去，服务器也关了。</p>
+<p>具体换了什么、写了什么，现在都记不清了。大概是同一个循环：兴奋 → 写几篇 → 卡住 → 放弃。</p>
+<p><strong>第三阶段：2026 年初，AI 辅助写作</strong></p>
+<p>2025 年买了 Mac M1，2026 年初在甘肃过年时有空闲，加上 AI 工具的成熟，我的博客有了第二次生命 — 也就是现在的 <a href="https://zhyong.site/">材料与逻辑</a>。</p>
+<p>从 2026 年 2 月 1 日第一篇博客发表，到现在写了 69 篇。这些文章绝大部分是 AI 根据我的需求生成的，我在其中学习、理解知识点。主要写的是工作中的项目管理、材料、工艺方面的内容。</p>
+<p>AI 生成避免了花大精力书写，而且说实话，AI 写得比我好。</p>
+<p>但到了 2026 年底，我发现这种方法到了瓶颈。</p>
+<p>比如 APQP 项目管理流程，一共就 5 个大阶段，细知识点只有这么多，不可能一直让 AI 生成新内容。同时，通过阅读和学习，我已经能深入理解多数知识点，不需要再通过写博客来梳理了。</p>
+<p><strong>第四阶段：2027 年，手写 + 少量 AI</strong></p>
+<p>看到一些好的博客 — <a href="https://mobius.blog/">莫比乌斯</a>、<a href="https://suiyan.cc/">碎言</a>、<a href="https://www.52txr.cn/">陶小桃 Blog</a>、<a href="https://blog.solazy.me/">So!azy</a> — 我发现，博客不只是写技术。有观点、有思考、有生活记录，这些才是博客的生命力。</p>
+<p>2027 年，我想进入第四阶段：手写为主，AI 辅助为辅。</p>
+<h2 id="我学到了什么"><a href="#我学到了什么" class="headerlink" title="我学到了什么"></a>我学到了什么</h2><p>卡住之后，我开始想：别人是怎么做到持续输出的？</p>
+<p>我研究了 So!azy 的博客，他从 2024 年 11 月开始日更，到现在写了 400 多篇。题材涵盖职场观察、生活琐事、消费体验、社会现象、个人反思。</p>
+<p>我发现，他的选题不是”找”来的，而是”注意到”的。</p>
+<p><strong>四种选题来源：</strong></p>
+<ul>
+<li><strong>日常观察</strong>：把小事往深了想。比如帮妈妈买包子，能写出成年子女对父母的责任。</li>
+<li><strong>热点回应</strong>：在别人的话题里找到自己的立场。比如 AI 味博客，他能从 INTJ 的角度谈理性表达。</li>
+<li><strong>职场经历</strong>：从工作中提炼可迁移的认知。比如老板说他是”人精”，他能分析职场标签的双刃剑效应。</li>
+<li><strong>个人反思</strong>：审视自己的行为模式。比如日更写不出来的那天，他能反思思考与写作的关系。</li>
+</ul>
+<p><strong>选题公式：注意 + 追问 + 立场</strong></p>
+<ul>
+<li><strong>注意</strong>：对日常保持敏感，捕捉那些让你”动了一下”的瞬间</li>
+<li><strong>追问</strong>：不停留在表面，至少追问两层 — “这说明什么？””能推广到什么？”</li>
+<li><strong>立场</strong>：最终要有一个你自己的判断，不是中立地描述现象，而是说出”我怎么看”</li>
+</ul>
+<p>这解决了我”没东西可写”的问题。原来不是没素材，是我没注意到，或者注意到了没追问。</p>
+<h2 id="写博客的第一性原理"><a href="#写博客的第一性原理" class="headerlink" title="写博客的第一性原理"></a>写博客的第一性原理</h2><p>除了选题方法，我还想清楚了写博客的目的。</p>
+<p><a href="https://suiyan.cc/">碎言</a> 在《大 AI 时代，「博客」年度总结怎么写？》里提到：</p>
+<blockquote>
+<p>为自己而写，同时对未来的自己或明确的受众有用；以写日志的心态持续记录，让内容可回溯，也接受它天然具有的公共性。</p>
+</blockquote>
+<p>这句话点醒了我。</p>
+<p>第一阶段，我写技术博客，是为了”对别人有用”。这没问题，但当内容同质化后，这个动力就消失了。</p>
+<p>第三阶段，我写 AI 生成的技术文章，是为了”学习”。这也没问题，但当知识点写完后，这个动力也消失了。</p>
+<p>现在，我想回到”为自己而写”。</p>
+<p>写博客不是为了流量，不是为了证明自己写得好，而是逼自己想清楚。写作是思考的产物，是冰山浮出水面的那一小部分。如果水面之下的思维活动停止了，水面之上自然也就长不出任何东西。</p>
+<h2 id="下一步"><a href="#下一步" class="headerlink" title="下一步"></a>下一步</h2><p>2027 年，我打算这样做：</p>
+<ol>
+<li><strong>手写为主</strong>：观点、反思、生活记录，自己写。AI 可以帮我润色，但核心内容自己来。</li>
+<li><strong>练习选题</strong>：每天记录一个”动了一下”的瞬间，用三层追问展开。</li>
+<li><strong>接受不完美</strong>：语文水平差是事实，但写出来比写得好更重要。先完成，再完善。</li>
+</ol>
+<p>这篇文章，就是我的第一篇”手写”练习。</p>
+<p>写得不好，但至少写出来了。</p>
+]]></content>
+      <categories>
+        <category>写作</category>
+      </categories>
+      <tags>
+        <tag>个人反思</tag>
+        <tag>选题方法</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>2026 年度博客总结：69 篇文章背后的思考与成长</title>
     <url>/posts/bea2.html</url>
     <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="/assets/css/APlayer.min.css"><script src="/assets/js/APlayer.min.js" class="aplayer-secondary-script-marker"></script><blockquote>
@@ -533,8 +606,8 @@
       </categories>
       <tags>
         <tag>第一性原理</tag>
-        <tag>上瘾式学习</tag>
         <tag>马斯克</tag>
+        <tag>上瘾式学习</tag>
       </tags>
   </entry>
   <entry>
@@ -12735,8 +12808,8 @@ C --&gt; D[标准操作规程制定]</code></pre>
         <category>逻辑思维</category>
       </categories>
       <tags>
-        <tag>80/20法则</tag>
         <tag>演绎推理</tag>
+        <tag>80/20法则</tag>
       </tags>
   </entry>
   <entry>
@@ -15356,8 +15429,8 @@ C --&gt; D[标准操作规程制定]</code></pre>
         <category>文学作品</category>
       </categories>
       <tags>
-        <tag>阅读</tag>
         <tag>80/20法则</tag>
+        <tag>阅读</tag>
       </tags>
   </entry>
 </search>
