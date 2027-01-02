@@ -39,6 +39,8 @@
 <td>2 月（38 篇）</td>
 </tr>
 </tbody></table>
+<span id="more"></span>
+
 <h2 id="二、发布节奏：一场「二月风暴」"><a href="#二、发布节奏：一场「二月风暴」" class="headerlink" title="二、发布节奏：一场「二月风暴」"></a>二、发布节奏：一场「二月风暴」</h2><p><img src="/img/monthly_trend.png" alt="月度发布趋势"></p>
 <p>从月度分布来看，2026 年的写作呈现出极其明显的<strong>脉冲式特征</strong>：</p>
 <ul>
@@ -48,8 +50,6 @@
 <li>此后进入长达 5 个月的沉寂期（5-8 月零更新）</li>
 <li><strong>9-12 月</strong>缓慢恢复，共 10 篇</li>
 </ul>
-<span id="more"></span>
-
 <p><img src="/img/quarterly_dist.png" alt="季度分布"></p>
 <p><strong>Q1 一季度</strong>贡献了全年 <strong>75%</strong> 的文章。这种「集中爆发 + 长期沉淀」的模式，反映出我典型的写作习惯：利用春节假期和年初的整块时间进行系统性知识梳理，随后在工作中消化实践，年底再回顾输出。</p>
 <p><img src="/img/weekly_activity.png" alt="周度活跃度"></p>
@@ -392,11 +392,11 @@
         <category>个人成长</category>
       </categories>
       <tags>
+        <tag>效率提升</tag>
         <tag>读书笔记</tag>
         <tag>学习方法</tag>
         <tag>正念</tag>
         <tag>专注力</tag>
-        <tag>效率提升</tag>
       </tags>
   </entry>
   <entry>
@@ -533,8 +533,8 @@
       </categories>
       <tags>
         <tag>第一性原理</tag>
-        <tag>上瘾式学习</tag>
         <tag>马斯克</tag>
+        <tag>上瘾式学习</tag>
       </tags>
   </entry>
   <entry>
@@ -12219,8 +12219,8 @@ C --&gt; D[标准操作规程制定]</code></pre>
       </categories>
       <tags>
         <tag>macOS</tag>
-        <tag>效率提升</tag>
         <tag>开源工具</tag>
+        <tag>效率提升</tag>
         <tag>文件检索</tag>
       </tags>
   </entry>
